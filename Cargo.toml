@@ -1,6 +1,6 @@
 [package]
 name = "karting-time"
-version = "1.6.5"
+version = "1.6.8"
 authors = ["Skippy <steelstone3@gmail.com>"]
 edition = "2024"
 repository = "https://github.com/Steelstone3/Karting-Time"
@@ -62,3 +62,5 @@ features = ["derive"]
 version = "0"
 default-features = false
 features = []
+
+[lints]
